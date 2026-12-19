@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Snake</title>
+<link rel="icon" href="favicon.ico">
+<script>
+  // redirige vers l'arène en CONSERVANT la query (ex. ?replay=243), contrairement à un
+  // simple meta-refresh qui la perdrait.
+  location.replace('arene' + location.search + location.hash);
+</script>
+</head>
+<body>
+<p>Redirection vers <a href="arene">l'arène</a>...</p>
+</body>
+</html>
